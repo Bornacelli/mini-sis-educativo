@@ -1,5 +1,12 @@
 # 🎓 Mini-SIS Educativo
 
+[![React](https://img.shields.io/badge/React-18.3-61dafb?style=flat&logo=react&logoColor=white)](https://reactjs.org/)
+[![Vite](https://img.shields.io/badge/Vite-5.4-646cff?style=flat&logo=vite&logoColor=white)](https://vitejs.dev/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.4-38bdf8?style=flat&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![React Router](https://img.shields.io/badge/React_Router-6.26-ca4245?style=flat&logo=reactrouter&logoColor=white)](https://reactrouter.com/)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![GitHub](https://img.shields.io/badge/GitHub-Bornacelli-181717?style=flat&logo=github)](https://github.com/Bornacelli/mini-sis-educativo)
+
 Sistema de Información Estudiantil (Student Information System) desarrollado como prueba técnica para **Edtools**. Una aplicación web completa que simula un sistema de gestión estudiantil con funcionalidades de matrícula y sistema de notificaciones mediante webhooks.
 
 ## 📋 Descripción del Proyecto
@@ -315,25 +322,44 @@ try {
 
 ## 📸 Capturas de Pantalla
 
-### Dashboard Principal
+> 💡 **Nota**: Para ver instrucciones detalladas sobre cómo tomar y agregar las capturas de pantalla, consulta [`screenshots/README.md`](./screenshots/README.md)
+
+<details>
+<summary>📌 <strong>Click para ver las capturas</strong></summary>
+
+<br>
+
+### 🏠 Dashboard Principal
 ![Dashboard](./screenshots/dashboard.png)
-*Vista general con métricas y últimas matrículas*
+*Vista general con métricas, gráficos y últimas matrículas realizadas*
 
-### Lista de Estudiantes
+---
+
+### 👥 Lista de Estudiantes
 ![Estudiantes](./screenshots/estudiantes.png)
-*Grid responsive con búsqueda y paginación*
+*Grid responsive con búsqueda en tiempo real y paginación*
 
-### Catálogo de Cursos
+---
+
+### 📚 Catálogo de Cursos
 ![Cursos](./screenshots/cursos.png)
-*Cards visuales con información completa*
+*Cards visuales con imágenes, créditos y niveles de dificultad*
 
-### Proceso de Matrícula
+---
+
+### ✏️ Proceso de Matrícula
 ![Matrícula](./screenshots/matricular.png)
-*Selectores interactivos de estudiante y curso*
+*Selectores interactivos de estudiante y curso con validación*
 
-### Historial de Webhooks
+---
+
+### 📡 Historial de Webhooks
 ![Webhooks](./screenshots/webhooks.png)
-*Registro completo con payloads JSON*
+*Registro completo con payloads JSON y estados de envío*
+
+</details>
+
+---
 
 ## 🔮 Mejoras Futuras
 
